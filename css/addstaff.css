@@ -1,0 +1,53 @@
+ body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #e0f7ff, #c5efff);
+            min-height: 100vh;
+        }
+        .form-container {
+            background: linear-gradient(to bottom, #f8fdff, #e6f7ff);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 123, 255, 0.15);
+            transition: all 0.3s ease;
+        }
+        .form-container:hover {
+            box-shadow: 0 8px 25px rgba(0, 123, 255, 0.2);
+        }
+        .form-title {
+            color: #1a56db;
+            border-bottom: 2px solid #93c5fd;
+            padding-bottom: 10px;
+        }
+        .form-input {
+            transition: all 0.3s;
+            border: 1px solid #93c5fd;
+        }
+        .form-input:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+        }
+        .btn {
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        .btn-save {
+            background: linear-gradient(to right, #2563eb, #1d4ed8);
+        }
+        .btn-clear {
+            background: linear-gradient(to right, #0ea5e9, #0284c7);
+        }
+        .btn-cancel {
+            background: linear-gradient(to right, #6b7280, #4b5563);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .btn:active {
+            transform: translateY(0);
+        }
+        .radio-label {
+            transition: all 0.2s;
+        }
+        .radio-label:hover {
+            background-color: #e6f0ff;
+        }
